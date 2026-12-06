@@ -1,0 +1,185 @@
+{
+  "variant": "13",
+  "author": "Руснак Даніїл Олександрович",
+  "group": "КН-4",
+  "files": [
+    "C:\\lab\\labs_output\\Звіт ПР№4 Руснак КН-4.docx",
+    "C:\\lab\\labs_output\\ПР№4_Прототип_тунелю_Руснак_КН-4.xlsx",
+    "C:\\lab\\labs_output\\Звіт ПР№5 Руснак КН-4 Blockchain.docx",
+    "C:\\lab\\labs_output\\ПР№5_blockchain_тунель_Руснак_КН-4.py",
+    "C:\\lab\\labs_output\\Звіт ПР№6 Руснак КН-4 Blockchain.docx",
+    "C:\\lab\\labs_output\\ПР№6_blockchain_гуманітарна_допомога_Руснак_КН-4.py"
+  ],
+  "pr5_hashes": [
+    "4f4291b915d7ca239f5ecf7a1e629ea3f899f19a593e41ba1956b3ae3ea41ae2",
+    "db1dcac886df10cf96195cbe4016cc46f49eb87a73c6477dc112646c0aa89bea",
+    "e52dd0924d343b7895effd878b34287112ba2e57c089eaed9c1483f6d107e13e",
+    "fa3ad761b75f5b67a4d3eac681edf1204abe8daac753fa2ecde67581e4a47384",
+    "569df9ffebea3650ddcfcf8364d3cca9adc5ca7ea5c76078580493f87d3fa15a"
+  ],
+  "pr6_hashes": [
+    "9f5f41da0e2bce7efd70ebbc4e142bd1284fc73861e83d3bef5b806b3f6bb619",
+    "68e4dec018ed8a3d063c06385a3e859deb65e30bf2dc4d64cda48881a7781321",
+    "5d9a7b51cf2d4ab0de29218e5dedc78f9195689a3219b316dff0600e9b1ec727",
+    "8d21d6b4fa897143b33182575710362a0ba9d543ed9eeff988c717b35a111fef",
+    "1b6415cc2e350ce2fa8a95ed3036cc9ca1f787e2897f297b07bc674822bd028e",
+    "497a3bb18c3a259e3228df20715cd25ff8fb28d3deec54aa8fe697bdc75ad4fd"
+  ],
+  "pr5_initial_validation": [
+    {
+      "block": 0,
+      "own_ok": true,
+      "link_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 1,
+      "own_ok": true,
+      "link_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 2,
+      "own_ok": true,
+      "link_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 3,
+      "own_ok": true,
+      "link_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 4,
+      "own_ok": true,
+      "link_ok": true,
+      "status": "OK"
+    }
+  ],
+  "pr5_tampered_validation": [
+    {
+      "block": 0,
+      "own_ok": true,
+      "link_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 1,
+      "own_ok": true,
+      "link_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 2,
+      "own_ok": false,
+      "link_ok": true,
+      "status": "ПОМИЛКА"
+    },
+    {
+      "block": 3,
+      "own_ok": true,
+      "link_ok": false,
+      "status": "ПОМИЛКА"
+    },
+    {
+      "block": 4,
+      "own_ok": true,
+      "link_ok": true,
+      "status": "OK"
+    }
+  ],
+  "pr6_validation": [
+    {
+      "block": 0,
+      "own_ok": true,
+      "link_ok": true,
+      "transition_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 1,
+      "own_ok": true,
+      "link_ok": true,
+      "transition_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 2,
+      "own_ok": true,
+      "link_ok": true,
+      "transition_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 3,
+      "own_ok": true,
+      "link_ok": true,
+      "transition_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 4,
+      "own_ok": true,
+      "link_ok": true,
+      "transition_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 5,
+      "own_ok": true,
+      "link_ok": true,
+      "transition_ok": true,
+      "status": "OK"
+    }
+  ],
+  "pr6_tampered_validation": [
+    {
+      "block": 0,
+      "own_ok": true,
+      "link_ok": true,
+      "transition_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 1,
+      "own_ok": true,
+      "link_ok": true,
+      "transition_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 2,
+      "own_ok": true,
+      "link_ok": true,
+      "transition_ok": true,
+      "status": "OK"
+    },
+    {
+      "block": 3,
+      "own_ok": false,
+      "link_ok": true,
+      "transition_ok": true,
+      "status": "ПОМИЛКА"
+    },
+    {
+      "block": 4,
+      "own_ok": true,
+      "link_ok": false,
+      "transition_ok": true,
+      "status": "ПОМИЛКА"
+    },
+    {
+      "block": 5,
+      "own_ok": true,
+      "link_ok": true,
+      "transition_ok": true,
+      "status": "OK"
+    }
+  ],
+  "pr6_invalid_transition": {
+    "previous_status": "У дорозі",
+    "new_status": "Отримано",
+    "accepted": false
+  }
+}
